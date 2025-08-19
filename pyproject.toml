@@ -1,0 +1,16 @@
+[line-length]
+line-length = 88
+
+[include]
+extend-include = ["*.py"]
+
+[exclude]
+extend-exclude = [
+    "__pycache__",
+    "build",
+    "dist",
+    ".venv",
+    "venv",
+    ".git",
+    "*.egg-info"
+]
